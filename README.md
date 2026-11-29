@@ -10,7 +10,7 @@ aws/          terraform/      kubernetes/      docker/
 linux/        bash/           python/          git/
 github-actions/              gcp/             nginx/
 postgresql/   redis/          react/           nodejs/
-solidity/ 
+solidity/   SonarQube/       Trivy/          Ansible/
 
 root@nikhil:~# cat skill-levels
 AWS              █████████░  85%
@@ -23,11 +23,6 @@ Git              █████████░  85%
 Bash             ███████░░░  75%
 GCP              ███████░░░  70%
 Python           ███████░░░  70%
-
-root@nikhil:~# free -h
-knowledge     100%
-used           76%
-free           24%
 
 ```
 <br>
