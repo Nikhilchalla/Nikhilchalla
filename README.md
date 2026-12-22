@@ -12,18 +12,6 @@ github-actions/              gcp/             nginx/
 postgresql/   redis/          react/           nodejs/
 solidity/   SonarQube/       Trivy/          Ansible/
 
-root@nikhil:~# cat skill-levels
-AWS              █████████░  85%
-Terraform        █████████░  85%
-Docker           █████████░  85%
-Kubernetes       ████████░░  80%
-Linux            ████████░░  80%
-CI/CD            ████████░░  80%
-Git              █████████░  85%
-Bash             ███████░░░  75%
-GCP              ███████░░░  70%
-Python           ███████░░░  70%
-
 ```
 <br>
 
